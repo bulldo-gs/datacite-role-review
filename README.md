@@ -20,3 +20,7 @@ The function reads public DOI metadata from DataCite. The DOI you enter is sent 
 - [EarthScope’s account of working with creator identifiers](https://doi.org/10.71938/t5bn-bm23)
 
 For a related catalog exercise, [import a historical society as a single creator in Zotero](https://bulldo.gs/jobs/document-review/#local-history-catalog).
+
+## Review for classroom use
+
+Which worksheet fields leave Google when a student checks a DOI? Follow the two formula arguments, repeat the comparison offline, and see what changes if a later version adds a student name or sends results elsewhere. [Campus reviewer’s worksheet guide](campus-review/README.md)
